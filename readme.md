@@ -77,7 +77,7 @@ The web interface provides:
 - Curve configuration
 - System status monitoring
 
-[<img src=".github/screenshot.png" height="300"/>](.github/screenshot.png)
+[<img src=".github/screenshot.png" width="300"/>](.github/screenshot.png)
 
 ## Safety Notes
 

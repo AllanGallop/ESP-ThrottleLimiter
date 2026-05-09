@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { margin:0; background:#0f0f0f; color:#eee; font-family:sans-serif; }
+#c { width:100vw; height:52vh; display:block; background:#0f0f0f; }
+.panel { padding:10px; }
+.telemetry {
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap:8px;
+}
+.card {
+  background:#1b1b1b;
+  border:1px solid #333;
+  border-radius:8px;
+  padding:8px 10px;
+}
+.card b { display:block; color:#aaa; font-size:12px; font-weight:600; margin-bottom:4px; }
+.card span { font-size:18px; }
+.row { margin:10px 0; }
+input[type=range] { width:100%; }
+button { width:100%; padding:14px; font-size:18px; }
+</style>
+</head>
+
+<body>
+
+<canvas id="c"></canvas>
+
+<div class="panel telemetry">
+  <div class="card"><b>Throttle In</b><span id="vin">--</span></div>
+  <div class="card"><b>Throttle Out</b><span id="vout">--</span></div>
+  <div class="card"><b>Temp</b><span id="t">--</span></div>
+  <div class="card"><b>Current</b><span id="i">--</span></div>
+  <div class="card"><b>Limit</b><span id="l">--</span></div>
+  <div class="card"><b>Override</b><span id="o">--</span></div>
+  <div class="card"><b>Override Raw</b><span id="oraw">--</span></div>
+</div>
+
+<div class="panel">
+  <h3>Temp Map</h3>
+  <div id="tempSliders"></div>
+
+  <h3>Current Map</h3>
+  <div id="currSliders"></div>
+
+  <button onclick="saveMaps()">Save Maps</button>
+</div>
+
+<script src="/app.js"></script>
+
+</body>
+</html>
